@@ -1,0 +1,29 @@
+Hi Nooshin,
+
+I have been refining the Qazvin street in a separate Unity working scene, including the building materials, doors and windows, market props, a courtyard house study, and an initial palace layout.
+
+There are a few technical questions that would benefit from the professional team's guidance:
+
+1. Unity version and rendering pipeline
+The project currently uses Unity 6000.6.3f1 and URP 17.6. Which exact Unity version and rendering pipeline should we all use when combining our work? Some downloaded assets were made for the Built-in pipeline and require material conversion.
+
+2. Preparing detailed models for real-time use
+The downloaded palace, ram sculpture, and mountain contain approximately 240,000, 447,000, and 81,000 triangles respectively. They were originally printable models, and the palace has visible surface defects. Could the team advise or help with mesh repair, decimation, UV mapping, texture baking, LODs, and simplified collision meshes?
+
+3. Performance requirements
+What platform, minimum hardware, target frame rate, and model/texture budgets should we work toward? Play-mode performance has not yet been measured, so I cannot confirm that the current scene meets the game's requirements.
+
+4. Combining and sharing our work
+Should we submit separate scenes, prefabs, or additive scenes? What Git workflow should we use to avoid conflicting Unity scene edits, and should larger future assets use Git LFS?
+
+5. Player movement and scene scale
+Could the team provide the player controller and the expected camera height, doorway clearance, movement rules, and collision/navigation requirements? The current scene is an environment study and has not yet been validated for gameplay.
+
+I can continue the visual refinement, but guidance on these points would help me prepare the scene correctly for integration. It would also help to confirm the historical references and approved asset list.
+
+The scene is still work in progress. Earlier edit checks reported no Console errors, but that does not establish that performance or gameplay testing has passed. Unity was not connected during the latest packaging check.
+
+Thank you for taking these questions to the game planning team.
+
+Best,
+Jiawei
