@@ -1,0 +1,73 @@
+{
+  "source": "https://3dassets.dev/assets/desert-mosque-and-madrasa-courtyard-courtyard-arcade-b-5ae70c52",
+  "license": "CC0",
+  "ai_assisted": true,
+  "historical_status": "Generic invented architecture; not verified 16th century Iran",
+  "materials": [
+    {
+      "name": "stone",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.52,
+          0.46,
+          0.39,
+          1
+        ],
+        "roughnessFactor": 0.96,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "sandstone",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.79,
+          0.68,
+          0.5,
+          1
+        ],
+        "roughnessFactor": 0.95,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "cobalt",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.12,
+          0.21,
+          0.5,
+          1
+        ],
+        "roughnessFactor": 0.32,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "plaster",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.91,
+          0.88,
+          0.81,
+          1
+        ],
+        "roughnessFactor": 0.97,
+        "metallicFactor": 0
+      }
+    },
+    {
+      "name": "glaze",
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.16,
+          0.62,
+          0.62,
+          1
+        ],
+        "roughnessFactor": 0.3,
+        "metallicFactor": 0
+      }
+    }
+  ]
+}

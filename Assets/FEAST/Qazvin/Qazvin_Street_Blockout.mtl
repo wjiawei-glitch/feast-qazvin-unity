@@ -1,0 +1,60 @@
+newmtl earth
+Kd 0.59 0.4 0.27
+Ka 0.1 0.1 0.1
+Ks 0 0 0
+
+newmtl plaster
+Kd 0.75 0.65 0.48
+Ka 0.1 0.1 0.1
+Ks 0 0 0
+
+newmtl brick
+Kd 0.48 0.29 0.2
+Ka 0.1 0.1 0.1
+Ks 0 0 0
+
+newmtl wood
+Kd 0.31 0.22 0.15
+Ka 0.1 0.1 0.1
+Ks 0 0 0
+
+newmtl cloth
+Kd 0.47 0.26 0.18
+Ka 0.1 0.1 0.1
+Ks 0 0 0
+
+newmtl cloth_blue
+Kd 0.2 0.36 0.39
+Ka 0.1 0.1 0.1
+Ks 0 0 0
+
+newmtl stone
+Kd 0.6 0.55 0.45
+Ka 0.1 0.1 0.1
+Ks 0 0 0
+
+newmtl water
+Kd 0.25 0.47 0.53
+Ka 0.1 0.1 0.1
+Ks 0 0 0
+
+newmtl dark
+Kd 0.2 0.15 0.12
+Ka 0.1 0.1 0.1
+Ks 0 0 0
+
+newmtl green
+Kd 0.3 0.37 0.19
+Ka 0.1 0.1 0.1
+Ks 0 0 0
+
+newmtl fruit
+Kd 0.62 0.24 0.14
+Ka 0.1 0.1 0.1
+Ks 0 0 0
+
+newmtl sand
+Kd 0.68 0.55 0.39
+Ka 0.1 0.1 0.1
+Ks 0 0 0
+
