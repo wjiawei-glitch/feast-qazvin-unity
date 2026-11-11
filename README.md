@@ -2,6 +2,16 @@
 
 Work in progress for a sixteenth-century Qazvin street environment. This is an editable Unity project, not a packaged game. Historical accuracy and gameplay integration still require team review.
 
+## November update: covered bazaar
+
+The updated layout follows the instructor's sketch and includes a green square, palace garden, covered bazaar, cross street and landmark sites. From the street, enter the brick-vaulted market passage with stalls on either side, then continue to the open court. The bazaar is an interpretive design, not a reconstruction of the later Sa'd al-Saltaneh complex.
+
+This public Unity project uses shareable substitutes for buildings and props from third-party packs whose source files are not included. The full local version retains its licensed models and materials. The public scene was opened and rendered in Unity; player movement and gameplay have not been tested.
+
+- [Public project: bazaar interior](Preview/bazaar-public.png)
+- [Full local scene: reference render only](Preview/bazaar-local-reference.png)
+- [Licensed architectural pack](https://assetstore.unity.com/packages/3d/environments/historic/the-middle-east-an-arabic-persian-environment-building-kit-309118)
+
 ## Open the project
 
 1. Install Unity **6000.6.3f1** through Unity Hub. The project uses **URP 17.6**.
@@ -15,7 +25,7 @@ The embedded CoplayDev MCP editor package is optional for ordinary scene viewing
 
 ## Current limitations
 
-Palace/sculpture/terrain meshes came from printable models and have high triangle counts. Palace surfaces need repair. Performance, player collisions, navigation, and gameplay have not been verified. See `TECHNICAL_QUESTIONS.md` for questions to the professional team. Unity was not running during the latest packaging check, so this copy has not yet passed a fresh-machine import test.
+Palace/sculpture/terrain meshes came from printable models and have high triangle counts. Palace surfaces need repair. Performance, player collisions, navigation, and gameplay have not been verified. See `TECHNICAL_QUESTIONS.md` for questions to the professional team. This copy has not yet passed a fresh-machine import test.
 
 ## Asset terms
 
