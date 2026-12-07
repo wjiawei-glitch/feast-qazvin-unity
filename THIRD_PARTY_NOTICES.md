@@ -24,6 +24,10 @@ CoplayDev/MCP for Unity: https://github.com/CoplayDev/unity-mcp
 
 Embedded package retains its upstream license files. Local machine configuration and server virtual environments are not included.
 
+## Excluded commercial and unverified packs
+
+The local working scene uses the Unity Asset Store pack [The Middle East — An Arabic Persian Environment, Building Kit](https://assetstore.unity.com/packages/3d/environments/historic/the-middle-east-an-arabic-persian-environment-building-kit-309118), plus supplied Medieval Market and Shahzdeh Mahan Historical Garden resources. Their source meshes, materials and textures are excluded from this public project. Public scene substitutes use original primitive geometry or generated arches and the separately attributed shareable materials above. Full-local preview images are reference renders, not included source assets or a grant of redistribution rights.
+
 ## Original project content
 
 Original Feast/team assets and scene work remain subject to their owners' terms. This package does not assign a new open-source license to that content.
